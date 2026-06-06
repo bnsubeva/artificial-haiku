@@ -1,0 +1,6 @@
+haiku_master_service
+haiku_master_daemon
+haiku_masterctl
+haiku_student
+haiku_librarian
+*.log
